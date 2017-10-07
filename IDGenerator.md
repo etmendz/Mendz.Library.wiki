@@ -7,9 +7,9 @@ IDGenerator(int) | Initializes an IDGenerator with an optional seed. The default
 ## Properties
 Name | Description
 ---- | -----------
-ID | Gets the current ID.
+int ID | Gets the current ID.
 ## Methods
 Name | Description
 ---- | -----------
 Seed(int) | Seeds an IDGenerator.
-Generate() | Generates an ID.
+int Generate() | Generates an ID.
