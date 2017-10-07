@@ -3,8 +3,8 @@ Mendz.Library provides helper and utility classes or types. The Mendz.Library na
 ## Contents
 Name | Description
 ---- | -----------
-IDGenerator | Represents an ID generator.
-SingletonBase | A base class to define a singleton.
+[IDGenerator](https://github.com/etmendz/Mendz.Library/wiki/IDGenerator) | Represents an ID generator.
+[SingletonBase](https://github.com/etmendz/Mendz.Library/wiki/SingletonBase) | A base class to define a singleton.
 ## Announcements
 Date | Description
 ---- | -----------
