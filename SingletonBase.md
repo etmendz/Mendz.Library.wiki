@@ -5,7 +5,7 @@ None.
 ## Properties
 Name | Description
 ---- | -----------
-Instance | Gets the instance of the class T.
+T Instance | Gets the instance of the class T.
 ## Methods
 None.
 ## Remarks
