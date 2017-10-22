@@ -1,14 +1,31 @@
 # Welcome to the Mendz.Library wiki!
-Mendz.Library provides helper and utility classes or types. The Mendz.Library namespace organizes general purpose classes or types that can be used in various projects.
+Mendz.Library provides helper and utility classes, types and extensions. The Mendz.Library namespace organizes general purpose classes or types that can be used in various projects.
 ## Announcements
 Date | Description
 ---- | -----------
+10/22/2017 | Released v1.1.0.
 10/7/2017 | Added unit test project.
 10/6/2017 | Released v1.0.0.
-## Contents
+## Namespaces
+### Mendz.Library
+#### Contents
 Name | Description
 ---- | -----------
+CommandProcess | Provides methods to start a command process (usually, a window-less process).
+ShellProcess | Provides methods to start a shell process (usually, a windowed process).
 [IDGenerator](https://github.com/etmendz/Mendz.Library/wiki/IDGenerator) | Represents an ID generator.
 [SingletonBase](https://github.com/etmendz/Mendz.Library/wiki/SingletonBase) | A base class to define a singleton.
+IGenericMapper | Defines a mapper.
+IStreamingMapper | Defines a streaming mapper.
+### Mendz.Library.Extensions
+#### Contents
+Name | Description
+---- | -----------
+StringExtensions | String class extensions.
+### Mendz.Library.Extensions.IO
+#### Contents
+Name | Description
+---- | -----------
+TextReaderExtensions | TextReader class extensions.
 ## Download
 [NuGet package](https://www.nuget.org/packages/Mendz.Library/)
