@@ -16,7 +16,7 @@ CommandProcess | Provides methods to start a command process (usually, a window-
 ShellProcess | Provides methods to start a shell process (usually, a windowed process).
 [IDGenerator](https://github.com/etmendz/Mendz.Library/wiki/IDGenerator) | Represents an ID generator.
 [SingletonBase](https://github.com/etmendz/Mendz.Library/wiki/SingletonBase) | A base class to define a singleton.
-IGenericMapper | Defines a mapper.
+[IGenericMapper](https://github.com/etmendz/Mendz.Library/wiki/IGenericMapper) | Defines a mapper.
 IStreamingMapper | Defines a streaming mapper.
 MapperExtensions | IGenericMapper and IStreamingMapper extensions.
 ### Mendz.Library.Extensions
