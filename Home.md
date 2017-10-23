@@ -3,6 +3,7 @@ Mendz.Library provides helper and utility classes, types and extensions. The Men
 ## Announcements
 Date | Description
 ---- | -----------
+10/23/2017 | Released v1.1.1.
 10/22/2017 | Released v1.1.0.
 10/7/2017 | Added unit test project.
 10/6/2017 | Released v1.0.0.
@@ -17,6 +18,7 @@ ShellProcess | Provides methods to start a shell process (usually, a windowed pr
 [SingletonBase](https://github.com/etmendz/Mendz.Library/wiki/SingletonBase) | A base class to define a singleton.
 IGenericMapper | Defines a mapper.
 IStreamingMapper | Defines a streaming mapper.
+MapperExtensions | IGenericMapper and IStreamingMapper extensions.
 ### Mendz.Library.Extensions
 #### Contents
 Name | Description
