@@ -1,7 +1,5 @@
 # IGenericMapper&lt;TInput, TOutput&gt;
 Defines a mapper.
-## Constructors
-None.
 ## Properties
 None.
 ## Methods
