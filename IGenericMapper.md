@@ -47,15 +47,8 @@ Which can be tested as follows:
 ```C#
     string personCSV = "1,Mendz";
     PersonCSVToPerson personCSVToPerson = new PersonCSVToPerson();
+    //Person person = personCSVToPerson.Map(personCSV); // using the extension
     Person person = personCSVToPerson.Map(personCSV, () => new Person());
-    Assert.AreEqual(1, person.ID);
-    Assert.AreEqual("Mendz", person.Name);
-```
-Using the extension:
-```C#
-    string personCSV = "1,Mendz";
-    PersonCSVToPerson personCSVToPerson = new PersonCSVToPerson();
-    Person person = personCSVToPerson.Map(personCSV);
     Assert.AreEqual(1, person.ID);
     Assert.AreEqual("Mendz", person.Name);
 ```
