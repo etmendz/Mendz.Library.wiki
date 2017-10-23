@@ -6,6 +6,10 @@ None.
 Name | Description
 ---- | -----------
 IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt;, Func&lt;TOutput&gt;) | Maps a stream of inputs and stream the outputs.
+## Extension Methods
+Name | Description
+---- | -----------
+IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt) | Maps a stream of inputs and stream the outputs. It is assumed that the IStreamingMapper implementation can internally create TOutput without relying on the Func<TOutput> instance, which is passed as null.
 ## Example
 ```C#
 using Mendz.Library;
@@ -56,6 +60,7 @@ Which can be tested as follows:
     string[] persons = new string[] { "1,Mendz", "2,AsI", "3,SeeTech" };
     int counter = 0;
     PersonCSVsToPersons personCSVsToPersons = new PersonCSVsToPersons();
+    //foreach (var person in personCSVsToPersons.Map(persons)) // using the extension
     foreach (var person in personCSVsToPersons.Map(persons, () => new Person()))
     {
         counter++;
