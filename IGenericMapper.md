@@ -5,7 +5,11 @@ None.
 ## Methods
 Name | Description
 ---- | -----------
-TInput Map(TOutput, Func&lt;TOutput&gt;) | Maps the input to the output.
+TOutput Map(TInput, Func&lt;TOutput&gt;) | Maps the input to the output.
+## Extension Methods
+Name | Description
+---- | -----------
+TOutput Map(TInput) | Maps the input to the output. It is assumed that the IGenericMapper implementation can internally create TOutput without relying on the Func<TOutput> instance, which is passed as null.
 ## Example
 ```C#
 using Mendz.Library;
@@ -44,6 +48,14 @@ Which can be tested as follows:
     string personCSV = "1,Mendz";
     PersonCSVToPerson personCSVToPerson = new PersonCSVToPerson();
     Person person = personCSVToPerson.Map(personCSV, () => new Person());
+    Assert.AreEqual(1, person.ID);
+    Assert.AreEqual("Mendz", person.Name);
+```
+Using the extension:
+```C#
+    string personCSV = "1,Mendz";
+    PersonCSVToPerson personCSVToPerson = new PersonCSVToPerson();
+    Person person = personCSVToPerson.Map(personCSV);
     Assert.AreEqual(1, person.ID);
     Assert.AreEqual("Mendz", person.Name);
 ```
