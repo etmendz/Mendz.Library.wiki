@@ -1,11 +1,11 @@
 # Welcome to the Mendz.Library wiki!
-Mendz.Library provides helper and utility classes, types and extensions. The Mendz.Library namespace organizes general purpose classes or types that can be used in various projects.
+Mendz.Library provides helper and utility classes, types and extensions. The Mendz.Library namespace organizes general purpose classes, types and extensions that can be used in various projects.
 ## Announcements
 Date | Description
 ---- | -----------
 10/23/2017 | Released v1.1.1.
 10/22/2017 | Released v1.1.0.
-10/7/2017 | Added unit test project.
+10/7/2017 | Added a unit test project.
 10/6/2017 | Released v1.0.0.
 ## Namespaces
 ### Mendz.Library
