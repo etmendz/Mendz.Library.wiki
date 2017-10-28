@@ -9,7 +9,7 @@ IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt;, Func&lt;TOutput&gt;) |
 ## Extension Methods
 Name | Description
 ---- | -----------
-IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt) | Maps a stream of inputs and stream the outputs. It is assumed that the IStreamingMapper implementation can internally create TOutput without relying on the Func<TOutput> instance, which is passed as null.
+IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt) | Maps a stream of inputs and stream the outputs. It is assumed that the IStreamingMapper implementation can internally create TOutput without relying on the Func&lt;TOutput&gt; instance, which is passed as null.
 ## Example
 ```C#
 using Mendz.Library;
@@ -42,9 +42,9 @@ namespace Example
         }
     }
 
-    public class PersonCSVsToPersons : IStreamingMapper&lt;string, Person&gt;
+    public class PersonCSVsToPersons : IStreamingMapper<string, Person>
     {
-        public IEnumerable&lt;Person&gt; Map(IEnumerable&lt;string&gt; input, Func&lt;Person&gt; instance)
+        public IEnumerable<Person> Map(IEnumerable<string> input, Func<Person> instance)
         {
             PersonCSVToPerson personCSVToPerson = new PersonCSVToPerson();
             foreach (var item in input)
