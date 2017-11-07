@@ -3,6 +3,7 @@ Mendz.Library provides helper and utility classes, types and extensions. The Men
 ## Announcements
 Date | Description
 ---- | -----------
+11/7/2017 | Released v1.2.1.
 11/4/2017 | Released v1.2.0.
 10/23/2017 | Released v1.1.1.
 10/22/2017 | Released v1.1.0.
