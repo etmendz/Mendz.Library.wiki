@@ -22,38 +22,8 @@ Name | Description
 ---- | -----------
 IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt;) | Maps a stream of inputs and streams the outputs. It is assumed that the IStreamingMapper implementation can internally create TOutput without relying on the Func&lt;TOutput&gt; instance, which is passed as null.
 ## Example
+Using the PersonToCVSPerson example in [https://github.com/etmendz/Mendz.Library/wiki/IGenericMapper](https://github.com/etmendz/Mendz.Library/wiki/IGenericMapper):
 ```C#
-using Mendz.Library;
-
-namespace Example
-{
-    public class Person
-    {
-        public int ID { get; set; }
-        public string Name { get; set; }
-    }
-
-    public class PersonCSVToPerson : IGenericMapper<string, Person>
-    {
-        public Person Map(string input, Func<Person> instance)
-        {
-            string[] p = input.Split(',');
-            Person person;
-            if (instance == null)
-            {
-                person = new Person();
-            }
-            else
-            {
-                person = instance();
-            }
-            person.ID = Convert.ToInt32(p[0]);
-            person.Name = p[1];
-            return person;
-        }
-    }
-}
-...
     string[] persons = new string[] { "1,Mendz", "2,AsI", "3,SeeTech" };
     int counter = 0;
     foreach (var person in GenericStreamingMapper.Map(new PersonToCVSPerson(), persons, () => new Person()))
