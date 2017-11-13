@@ -27,7 +27,7 @@ Using the PersonToCVSPerson example in [https://github.com/etmendz/Mendz.Library
     string[] persons = new string[] { "1,Mendz", "2,AsI", "3,SeeTech" };
     int counter = 0;
     foreach (var person in GenericStreamingMapper.Map(
-        new PersonToCVSPerson(), persons, () => new Person()))
+        persons, () => new Person(), new PersonToCVSPerson()))
     {
         counter++;
         switch (counter)
