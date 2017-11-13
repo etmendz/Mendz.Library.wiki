@@ -22,7 +22,7 @@ ShellProcess | Provides methods to start a shell process (usually, a windowed pr
 [IStreamingMapper](https://github.com/etmendz/Mendz.Library/wiki/IStreamingMapper) | Defines a streaming mapper.
 MapperExtensions | IGenericMapper and IStreamingMapper extensions.
 [StreamingGenericMapperBase](https://github.com/etmendz/Mendz.Library/wiki/StreamingGenericMapperBase) | The base class of a streaming mapper that also implements its generic mapper.
-GenericStreamingMapper | Represents a streaming mapper with generic mapper dependency injection.
+[GenericStreamingMapper](https://github.com/etmendz/Mendz.Library/wiki/GenericStreamingMapper) | Represents a streaming mapper with generic mapper dependency injection.
 ### Mendz.Library.Extensions
 #### Contents
 Name | Description
