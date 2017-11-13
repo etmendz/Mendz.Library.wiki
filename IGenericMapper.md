@@ -9,7 +9,7 @@ TOutput Map(TInput, Func&lt;TOutput&gt;) | Maps the input to the output.
 ## Extension Methods
 Name | Description
 ---- | -----------
-TOutput Map(TInput) | Maps the input to the output. It is assumed that the IGenericMapper implementation can internally create TOutput without relying on the Func<TOutput> instance, which is passed as null.
+TOutput Map(TInput) | Maps the input to the output. It is assumed that the IGenericMapper implementation can internally create TOutput without relying on the Func&lt;TOutput&gt; instance, which is passed as null.
 ## Example
 ```C#
 using Mendz.Library;
