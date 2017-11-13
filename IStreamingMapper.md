@@ -83,3 +83,4 @@ Which can be tested as follows:
         }
     }
 ```
+You might find the above example better implemented using [StreamingGenericMapperBase](https://github.com/etmendz/Mendz.Library/wiki/StreamingGenericMapperBase).
