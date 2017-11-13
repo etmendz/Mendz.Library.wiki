@@ -5,11 +5,11 @@ None.
 ## Methods
 Name | Description
 ---- | -----------
-IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt;, Func&lt;TOutput&gt;) | Maps a stream of inputs and stream the outputs.
+IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt;, Func&lt;TOutput&gt;) | Maps a stream of inputs and streams the outputs.
 ## Extension Methods
 Name | Description
 ---- | -----------
-IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt) | Maps a stream of inputs and stream the outputs. It is assumed that the IStreamingMapper implementation can internally create TOutput without relying on the Func&lt;TOutput&gt; instance, which is passed as null.
+IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt;) | Maps a stream of inputs and streams the outputs. It is assumed that the IStreamingMapper implementation can internally create TOutput without relying on the Func&lt;TOutput&gt; instance, which is passed as null.
 ## Example
 ```C#
 using Mendz.Library;
