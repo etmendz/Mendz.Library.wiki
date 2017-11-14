@@ -16,6 +16,7 @@ Name | Description
 TOutput Map(TInput) | Maps the input to the output. It is assumed that the IGenericMapper implementation can internally create TOutput without relying on the Func<TOutput> instance, which is passed as null.
 IEnumerable&lt;TOutput&gt; Map(IEnumerable&lt;TInput&gt;) | Maps a stream of inputs and streams the outputs. It is assumed that the IStreamingMapper implementation can internally create TOutput without relying on the Func&lt;TOutput&gt; instance, which is passed as null.
 ## Example
+Observe in this example that the generic mapper implementation is also stream-able. There is no need to implement a separate IStreamingMapper object. 
 ```C#
 using Mendz.Library;
 
