@@ -1,14 +1,13 @@
 # GenericStreamingMapper&lt;TInput, TOutput&gt;
-Represents a streaming mapper with generic mapper dependency injection.
+Represents a streaming mapper that uses a provided generic mapper.
 ## Constructors
 Name | Description
 ---- | -----------
-GenericStreamingMapper() | Creates a generic streaming mapper.
 GenericStreamingMapper(IGenericMapper&lt;TInput, TOutput&gt;) | Creates a generic streaming mapper with the given generic mapper.
 ## Properties
 Name | Description
 ---- | -----------
-GenericMapper | Gets or sets the generic mapper.
+GenericMapper | Gets the generic mapper.
 ## Methods
 Name | Description
 ---- | -----------
