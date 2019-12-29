@@ -3,6 +3,7 @@ Mendz.Library provides helper and utility classes, types and extensions. The Men
 ## Announcements
 Date | Description
 ---- | -----------
+12/28/2019 | Released v1.3.1.
 11/25/2019 | Released v1.3.0.1.
 11/24/2019 | Released v1.3.0.
 11/7/2017 | Released v1.2.1.
@@ -30,6 +31,16 @@ IAsyncStreamingMapper | Defines an asynchronous streaming mapper.
 AsyncMapperExtensions | IGenericMapper and IStreamingMapper extensions.
 AsyncStreamingGenericMapperBase | The base class of an asynchronous streaming mapper that also implements its asynchronous generic mapper.
 AsyncGenericStreamingMapper | Represents an asynchronous streaming mapper that uses a provided asynchronous generic mapper.
+### Mendz.Library.Conventions
+#### Contents
+Name | Description
+---- | -----------
+StampedFileNameBase | The base class for stamped filenames.
+StampedFileName | Defines a stamped filename.
+DateStampedFileName | Defines a date stamped filename.
+DateTimeStampedFileName | Defines a date/time stamped filename.
+FileOrganizerMode | Enumerates the file organizer modes.
+FileOrganizer | Provides methods to organize files in folders by date, year/month and year.
 ### Mendz.Library.Extensions
 #### Contents
 Name | Description
@@ -40,5 +51,6 @@ StringExtensions | String class extensions.
 Name | Description
 ---- | -----------
 TextReaderExtensions | TextReader class extensions.
+TextWriterExtensions | TextWriter class extensions.
 ## Download
 [NuGet package](https://www.nuget.org/packages/Mendz.Library/)
