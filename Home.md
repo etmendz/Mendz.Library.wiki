@@ -3,6 +3,7 @@ Mendz.Library provides helper and utility classes, types and extensions. The Men
 ## Announcements
 Date | Description
 ---- | -----------
+1/18/2020 | Released v1.3.1.1.
 12/28/2019 | Released v1.3.1.
 11/25/2019 | Released v1.3.0.1.
 11/24/2019 | Released v1.3.0.
@@ -41,6 +42,10 @@ DateStampedFileName | Defines a date stamped filename.
 DateTimeStampedFileName | Defines a date/time stamped filename.
 FileOrganizerMode | Enumerates the file organizer modes.
 FileOrganizer | Provides methods to organize files in folders by date, year/month and year.
+StreamingPropertyMapper | A convention-based mapper that uses System.Reflection to map matching properties in the input type to the output type.
+StreamingKeyValueMapper | A convention-based mapper that maps the indexed input key values to the indexed output key values.
+StreamingFromKeyValueMapper | A convention-based mapper that uses System.Reflection to map indexed input key values to the output's properties.
+StreamingToKeyValueMapper | A convention-based mapper that uses System.Reflection to map the input's properties to the indexed output key values.
 ### Mendz.Library.Extensions
 #### Contents
 Name | Description
